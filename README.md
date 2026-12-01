@@ -67,16 +67,16 @@ Preencher após executar de verdade (Passou / Falhou).
 
 | Teste | Cenário | Resultado | Observações |
 |-------|---------|-----------|-------------|
-| T01 | Abrir a aplicação (botão exibido) | _ | |
-| T02 | Clicar em Buscar Livros (lista exibida) | _ | |
-| T03 | Item mostra só título e ano | _ | |
-| T04 | Selecionar um livro (card aparece) | _ | |
-| T05 | Card com título, ano, descrição e capa | _ | |
-| T06 | Fechar card | _ | |
-| T07 | Mensagem de carregamento | _ | |
-| T08 | Falha da API (mensagem e tentar de novo) | _ | |
-| T09 | Clicar novamente no botão | _ | |
-| T10 | Tela estreita (celular) | _ | |
+| T01 | Abrir a aplicação (botão exibido) | Aprovado  | |
+| T02 | Clicar em Buscar Livros (lista exibida) | Aprovado | |
+| T03 | Item mostra só título e ano | Aprovado | |
+| T04 | Selecionar um livro (card aparece) | Aprovado | |
+| T05 | Card com título, ano, descrição e capa | Aprovado | |
+| T06 | Fechar card | Aprovado | |
+| T07 | Mensagem de carregamento | Aprovado | |
+| T08 | Falha da API (mensagem e tentar de novo) | Aprovado | |
+| T09 | Clicar novamente no botão | Aprovado | |
+| T10 | Tela estreita (celular) | Aprovado | |
 
 ### Defeitos encontrados
 | ID | Descrição | Passos | Esperado | Obtido | Status |
