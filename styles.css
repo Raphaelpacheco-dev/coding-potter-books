@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f1ea; color: #2b2b2b; }
+.app { max-width: 760px; margin: 0 auto; padding: 24px 16px; }
+h1 { text-align: center; font-size: clamp(1.4rem, 5vw, 2rem); }
+.btn {
+  display: block; margin: 16px auto; padding: 10px 20px; font-size: 1rem;
+  background: #740001; color: #fff; border: 0; border-radius: 6px; cursor: pointer;
+}
+.btn:hover { background: #a00; }
+.btn:disabled { opacity: .6; cursor: not-allowed; }
+.btn.secondary { background: #555; margin: 0 0 16px; }
+.msg { text-align: center; font-size: 1.1rem; }
+.msg.error { color: #b00020; }
+.book-list { list-style: none; padding: 0; margin: 24px 0; display: grid; gap: 10px; }
+.book-item {
+  width: 100%; display: flex; justify-content: space-between; gap: 12px;
+  padding: 14px 16px; font-size: 1rem; text-align: left; cursor: pointer;
+  background: #fff; border: 1px solid #ccc; border-radius: 8px;
+}
+.book-item:hover { border-color: #740001; background: #fff8f0; }
+.book-title { font-weight: 600; }
+.book-year { color: #666; white-space: nowrap; }
+.card { background: #fff; border: 1px solid #ccc; border-radius: 10px; padding: 16px; margin-top: 24px; }
+.card-body { display: flex; gap: 20px; align-items: flex-start; }
+.cover { width: 200px; max-width: 40%; border-radius: 6px; }
+.card-info h2 { margin-top: 0; }
+@media (max-width: 560px) {
+  .card-body { flex-direction: column; align-items: center; }
+  .cover { max-width: 70%; }
+}
