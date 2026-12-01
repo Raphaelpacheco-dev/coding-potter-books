@@ -47,11 +47,13 @@ src/
 ## Equipe
 | Integrante | Papel | Contribuições |
 |------------|-------|---------------|
-| _Nome 1_ | Scrum Master | _Issues, acompanhamento, revisão de PRs_ |
-| _Nome 2_ | Desenvolvedor | _Ex.: BookList e listagem_ |
-| _Nome 3_ | Desenvolvedor | _Ex.: BookCard e busca na API_ |
-| _Nome 4_ | Testador | _Ex.: testes T01–T05_ |
-| _Nome 5_ | Testador | _Ex.: testes T06–T10_ |
+| Ricardo Barreto | Scrum Master | _Issues, acompanhamento, revisão de PRs_ |
+| Rony Gabriel | Desenvolvedor | _Ex.: BookList e listagem_ |
+| Raphael Pacheco | Desenvolvedor | _Ex.: BookCard e busca na API_ |
+| Brenda Naiane | Testador | _Ex.: testes T01–T02_ |
+| Thiago Arthur | Testador | _Ex.: testes T03–T04_ |
+| Cauã Melo | Testador | _Ex.: testes T05–T06_ |
+| João Cirilo | Testador | _Ex.: testes T07–T10_ |
 
 ## Processo de desenvolvimento com Git
 - `main`: versão estável.
